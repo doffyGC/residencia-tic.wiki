@@ -1,0 +1,5 @@
+- Modelagem de dados (collections do MongoDB)
+- Diagrama de classes (desenvolver ainda)
+- Diagrama de atividades
+- Diagrama de sequência (desenvolver ainda)
+- Protótipos de alta fidelidade (linkar com figma)
