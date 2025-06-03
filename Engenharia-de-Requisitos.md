@@ -52,7 +52,7 @@ iniciantes.
 
 O desenvolvimento de histórias de usuário tem como objetivo escrever os requisitos funcionais do sistema de forma que consiga-se identificar os níveis de usuários que devem acessar o sistema.
 
-> 🔗 **[Clique aqui para visualizar as histórias de usuário](./Protótipos-Baixa-Fidelidade)**
+> 🔗 **[Clique aqui para visualizar as histórias de usuário](./Historias-de-Usuario)**
 
 REFERENCIAR US EM OUTRA PAGINA, SEGUINDO ESTRUTURA DO NOTION 
 ---
