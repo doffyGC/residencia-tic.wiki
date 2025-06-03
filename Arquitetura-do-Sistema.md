@@ -1,0 +1,4 @@
+- Diagrama geral da arquitetura (cliente-servidor)
+- Tecnologias utilizadas
+- Padrões e decisões de design (Bold)
+- Diagrama de componentes e de pacotes (pensando em fazer)
