@@ -54,7 +54,6 @@ O desenvolvimento de histórias de usuário tem como objetivo escrever os requis
 
 > 🔗 **[Clique aqui para visualizar as histórias de usuário](./Historias-de-Usuario)**
 
-REFERENCIAR US EM OUTRA PAGINA, SEGUINDO ESTRUTURA DO NOTION 
 ---
 
 ## ✏️ Protótipos de Baixa Fidelidade
