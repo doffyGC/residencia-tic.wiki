@@ -1,5 +1,3 @@
-- Diagrama de componentes e de pacotes (pensando em fazer)
-
 # 🏗️ Arquitetura do Sistema
 
 Esta seção descreve a arquitetura adotada para o sistema, destacando os principais componentes, tecnologias envolvidas, padrões de design utilizados e decisões arquiteturais. A arquitetura foi pensada para garantir escalabilidade, manutenibilidade e separação de responsabilidades entre as camadas.
