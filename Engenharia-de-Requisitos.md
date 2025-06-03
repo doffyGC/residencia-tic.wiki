@@ -1,0 +1,4 @@
+- Técnicas de elicitação utilizadas (entrevista livre)
+- Especificação de requisitos
+- User Stories
+- Protótipos de baixa fidelidade
