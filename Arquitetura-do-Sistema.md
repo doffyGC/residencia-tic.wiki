@@ -1,6 +1,3 @@
-- Diagrama geral da arquitetura (cliente-servidor)
-- Tecnologias utilizadas
-- Padrões e decisões de design (Bold)
 - Diagrama de componentes e de pacotes (pensando em fazer)
 
 # 🏗️ Arquitetura do Sistema
@@ -20,6 +17,9 @@ O sistema adota uma arquitetura **cliente-servidor**, com responsabilidades bem 
 CRIAR PAGE DE TECNOLOGIAS E REFERENCIAR AQUI
 > 🔗 [Clique aqui para visualizar as decisões de tecnologias utilizadas](./Tecnologias-Utilizadas)
 
+## 🧱 Diagrama de Componentes e de Pacotes 
+
+DESENVOLVER DIAGRAMAS E ADICIONAR AQUI
 
 
 
