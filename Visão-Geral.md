@@ -19,7 +19,7 @@ O **Sistema de Notificação e Monitoramento de Licitações Públicas** foi ide
 
 O sistema contempla:
 
-- Cadastro seguro de conexões com o PNCP.
+- Conexão direta com API do PNCP.
 - Configuração de filtros personalizados de pesquisa.
 - Notificações automáticas de novas licitações e mudanças de status.
 - Visualização e análise do histórico de licitações monitoradas.
