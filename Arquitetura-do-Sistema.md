@@ -12,7 +12,6 @@ O sistema adota uma arquitetura **cliente-servidor**, com responsabilidades bem 
 
 ## 🛠️ Tecnologias Utilizadas
 
-CRIAR PAGE DE TECNOLOGIAS E REFERENCIAR AQUI
 > 🔗 [Clique aqui para visualizar as decisões de tecnologias utilizadas](./Tecnologias-Utilizadas)
 
 ## 🧱 Diagrama de Componentes e de Pacotes 
