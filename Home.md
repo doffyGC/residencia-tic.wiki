@@ -24,6 +24,3 @@ Contém os principais diagramas utilizados para representar graficamente o compo
 
 ## 💻 [Desenvolvimento](https://github.com/doffyGC/residencia-tic/wiki/Desenvolvimento)
 Reúne informações práticas relacionadas à codificação, organização de pastas, guias de contribuição, padrões de desenvolvimento e instruções para execução do sistema localmente. Ainda não escrita, visto que não foi iniciado o desenvolvimento do sistema em si.
-
----
-
