@@ -13,7 +13,7 @@ Documenta os requisitos funcionais e não funcionais, além de histórias de usu
 ---
 
 ## 🏗️ [Arquitetura do Sistema](https://github.com/doffyGC/residencia-tic/wiki/Arquitetura-do-Sistema)
-Descreve as decisões arquiteturais adotadas, tecnologias utilizadas, padrões aplicados e a estrutura de componentes do sistema, promovendo uma visão técnica de alto nível.
+Descreve as decisões arquiteturais adotadas, tecnologias utilizadas e a estrutura de componentes do sistema, promovendo uma visão técnica de alto nível.
 
 ---
 
