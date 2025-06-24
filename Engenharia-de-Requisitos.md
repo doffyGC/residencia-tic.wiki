@@ -53,17 +53,3 @@ iniciantes.
 O desenvolvimento de histórias de usuário tem como objetivo escrever os requisitos funcionais do sistema de forma que consiga-se identificar os níveis de usuários que devem acessar o sistema.
 
 > 🔗 **[Clique aqui para visualizar as histórias de usuário](./Historias-de-Usuario)**
-
----
-
-## ✏️ Protótipos de Baixa Fidelidade
-
-Durante o processo de elicitação, foram desenvolvidos **protótipos de baixa fidelidade** para validar as ideias iniciais com as partes interessadas. Esses protótipos foram feitos com papel e seguindo a ideia de _wareframes_, e não em design final.
-
-> 🔗 **[Clique aqui para visualizar os protótipos](./Protótipos-Baixa-Fidelidade)**
-
-Os protótipos ajudaram a:
-- Validar fluxos de navegação;
-- Levantar ajustes antes da implementação;
-- Verificar como ficaria a organização das informações tanto em formato mobile quanto desktop;
-- Alinhar a visão entre equipe e cliente.
